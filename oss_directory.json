@@ -562,6 +562,13 @@
     "category": "Document Conversion & Processing"
   },
   {
+    "title": "Firecrawl",
+    "github_url": "https://github.com/firecrawl/firecrawl",
+    "homepage": "https://firecrawl.dev",
+    "description": "Search, scrape and crawl the web into clean Markdown or structured data. The core is open source (AGPL). Firecrawl Alexandria brings many data providers into one place, including public records at https://alexandria.firecrawl.dev/categories/public-records.",
+    "category": "Document Conversion & Processing"
+  },
+  {
     "title": "Instructor",
     "github_url": "https://github.com/567-labs/instructor",
     "homepage": "https://python.useinstructor.com/",
