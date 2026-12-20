@@ -66,7 +66,7 @@
     "title": "Python-Redlines",
     "github_url": "https://github.com/JSv4/Python-Redlines",
     "homepage": null,
-    "description": "Python wrapper around a C# utility (using Open-XML-PowerTools' WmlComparer) to generate tracked-change redlines between two .docx files. Pragmatic stop-gap for Python-based legal tooling.",
+    "description": "Generate native Word tracked changes between two .docx files from Python, with no Microsoft Word dependency. Runs the Docxodus comparison engine from a prebuilt binary bundled in the wheel.",
     "category": "Redlining & Document Comparison",
     "featured": 4
   },
@@ -74,7 +74,7 @@
     "title": "Docxodus",
     "github_url": "https://github.com/JSv4/Docxodus",
     "homepage": "https://opensource.legal/projects/docxodus",
-    "description": "Office XML redline engine forked from OpenXMLTools and upgraded to .NET 8. Compares Word documents, detects moved sections, converts DOCX to HTML, and ships as a NuGet package, npm module (via WebAssembly), and CLI.",
+    "description": "Structure-aware OOXML engine for Word documents. Compares two files into a redline with native tracked changes and move detection, renders DOCX to HTML and edits in place. Runs as a .NET library, in the browser through WebAssembly (npm), from Python, as CLI tools and as an MCP server for agents.",
     "category": "Redlining & Document Comparison",
     "featured": 2
   },
@@ -115,12 +115,47 @@
     "category": "Document Assembly & Contract Automation"
   },
   {
-    "title": "cite",
-    "github_url": "https://github.com/Open-Source-Legal/cite",
-    "homepage": "https://opensource.legal/",
-    "description": "Self-hosted Context Management System for legal AI — the layer that turns a pile of documents into structured, queryable context for agents. Django + React, with version-controlled corpuses, custom label schemas, human and AI annotation, semantic search, and an MCP server so agents retrieve grounded, citable context instead of raw files.",
+    "title": "OpenContracts",
+    "github_url": "https://github.com/Open-Source-Legal/OpenContracts",
+    "homepage": "https://open-source-legal.github.io/OpenContracts/",
+    "description": "Open-source document backend for legal AI. Self-hosted Django + React with parsing, version-controlled corpuses, permissions, human and AI annotation, a citation graph, structured extraction and semantic search, exposed over GraphQL, REST and an MCP server so agents retrieve grounded, citable context.",
     "category": "Context Management System (CMS)",
     "featured": 1
+  },
+  {
+    "title": "Doc Chipper",
+    "github_url": "https://github.com/Open-Source-Legal/doc-chipper",
+    "homepage": null,
+    "description": "Stateless document parsing service and Python framework. Send a PDF, DOCX, TXT or Markdown file and get back extracted text, a token layer with bounding boxes, structural annotations and relationships.",
+    "category": "Document Conversion & Processing"
+  },
+  {
+    "title": "Warp-Ingest",
+    "github_url": "https://github.com/Open-Source-Legal/Warp-Ingest",
+    "homepage": null,
+    "description": "Deterministic, rule-based PDF parser in pure Python. Produces word- and block-level bounding boxes, structural labels and the section hierarchy without a GPU or a model.",
+    "category": "Document Conversion & Processing"
+  },
+  {
+    "title": "Tabula Razer",
+    "github_url": "https://github.com/Open-Source-Legal/tabula-razer",
+    "homepage": null,
+    "description": "Structured data extraction as a Python package and CLI. Runs a fieldset of natural-language columns across a set of documents and writes one JSONL file per column.",
+    "category": "LLM & RAG Frameworks"
+  },
+  {
+    "title": "contract-data-model",
+    "github_url": "https://github.com/Open-Source-Legal/contract-data-model",
+    "homepage": null,
+    "description": "Python types and JSON Schema for the document JSON that OpenContracts, Doc Chipper, Tabula Razer and PlasmaPDF exchange: a token layer with bounding boxes, annotations, relationships and corpus exports.",
+    "category": "Legal Standards & Taxonomies"
+  },
+  {
+    "title": "react-contract-annotate",
+    "github_url": "https://github.com/Open-Source-Legal/react-contract-annotate",
+    "homepage": "https://open-source-legal.github.io/react-contract-annotate/",
+    "description": "Control-free React viewer and annotator for PDF and DOCX. Renders a document with annotations on top and leaves toolbars, menus and persistence to the host application.",
+    "category": "DOCX Manipulation & Rendering"
   },
   {
     "title": "CAML",
