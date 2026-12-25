@@ -74,6 +74,6 @@ python -c "import zipfile,re; x=zipfile.ZipFile('redline.docx').read('word/docum
 
 ## When the agent needs to edit, not just compare
 
-The same engine ships its own MCP server with tools to open, search, edit, comment on and compare a document. It needs the .NET 10 SDK. See the [Docxodus agent tools](https://github.com/JSv4/Docxodus#readme) for the client entry.
+The same engine ships its own MCP server with tools to open, search, edit, comment on and compare a document. It needs the .NET 10 SDK. [Let an agent edit a Word contract](/articles/edit-a-word-contract-with-an-agent) walks through one tracked edit.
 
 To give the agent a whole document repository to search and cite, connect it to the MCP endpoint of an [OpenContracts](https://github.com/Open-Source-Legal/OpenContracts) deployment. Browse the [tool directory](/directory) for other redlining and document comparison projects.
